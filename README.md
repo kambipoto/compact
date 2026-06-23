@@ -1,0 +1,2 @@
+# compact
+pour kali linux
